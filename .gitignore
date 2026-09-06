@@ -43,6 +43,7 @@ tmp
 # Project-local agent state
 /.planning/
 /skills-lock.json
+/.agents/snapshots/
 
 # Local upstream checkout retained for manual sync review.
 /tradingview-mcp/
