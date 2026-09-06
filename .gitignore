@@ -41,7 +41,7 @@ yarn-error.log*
 tmp
 
 # Project-local agent state
-/.planning/
+# /.planning/
 /skills-lock.json
 /.agents/snapshots/
 
