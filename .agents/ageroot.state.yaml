@@ -1,0 +1,40 @@
+schema: 1
+
+template:
+  name: ageroot
+  version: 0.1.0
+  source: https://github.com/gsdstr/ageroot_template
+  commit: b833f5fe01f25f5fbc98cd0e09439d820a2b0777
+
+installed_at: 2026-09-06T12:45:00+03:00
+rendered_at: 2026-09-06T12:45:00+03:00
+
+managed_files:
+  - path: AGENTS.md
+    strategy: managed-regions
+    snapshot: .agents/snapshots/AGENTS.md
+    sha256: 5e369461559c6ef75740b233b3aa4275a49bf3e27bfe3bfeff9af8281866ec14
+  - path: .agents/AGENTS.md
+    strategy: generated
+    snapshot: .agents/snapshots/.agents/AGENTS.md
+    sha256: 675bd75e863faee66d258ffc9a4f9a8e01f41277346b4904acd1e5d7aa9d3d41
+  - path: .agents/PREFERENCES.md
+    strategy: generated
+    snapshot: .agents/snapshots/.agents/PREFERENCES.md
+    sha256: eadce67ae712118e11a80cc8510bd3a2dede5268d887280ce033f607b30dcf06
+  - path: .agents/SETUP.md
+    strategy: generated
+    snapshot: .agents/snapshots/.agents/SETUP.md
+    sha256: 9603f27d30929a44929963830cc30d74038e29395ec6ce7c1d334295c69880b8
+  - path: .agents/SKILLS.md
+    strategy: generated
+    snapshot: .agents/snapshots/.agents/SKILLS.md
+    sha256: e1c6f82b9c3ea5397dcd5099fb6652c8cb1a285f79070dee18c9d615077f7da2
+  - path: .agents/rules/rtk-rules.md
+    strategy: generated
+    snapshot: .agents/snapshots/.agents/rules/rtk-rules.md
+    sha256: 23d7c851be99940a38c784238f61225290ae337090b18585ecf51b1cdac65222
+  - path: .agents/protocols/
+    strategy: generated
+  - path: .agents/skills/
+    strategy: external-link

@@ -1,18 +1,36 @@
-# TradingView AI Bridge
+# AGENTS.md — Adapter for Ageroot
 
-## Agent Infrastructure Adapter
-
-Reads `AGENTS.md` before doing any work. This file points it at
+<!-- region:adapter kind:generated -->
+Reads `.agents/AGENTS.md` before doing any work. This file points it at
 the portable brain in `.agents/`.
 
-### Startup (read in order)
+## Startup
+Read `.agents/AGENTS.md` before doing any work.
+
+## Hard rules
+- No force push to `main`, `production`, `staging`.
+
+## Managed regions
+
+This file uses the `managed-regions` update strategy.
+
+- Keep every Ageroot region marker intact, paired, and unnested.
+- Ageroot replaces `generated` regions during an approved update.
+- Put project-specific instructions only in the `project` user region. Ageroot
+  preserves that region across updates.
+- A malformed marker structure blocks the update instead of guessing how to
+  merge the file.
+<!-- endregion:adapter -->
+
+<!-- region:project kind:user -->
+## Startup (read in order)
 
 1. `.agents/AGENTS.md` — the map
-2. `.agents/memory/personal/PREFERENCES.md` — user conventions
+2. `.agents/PREFERENCES.md` — user conventions
 3. `.agents/memory/semantic/LESSONS.md` — distilled lessons
 4. `.agents/protocols/permissions.md` — hard rules
 
-### Hard rules
+## Hard rules
 
 - No force push to `main`, `production`, `staging`.
 - No modification of `.agents/protocols/permissions.md`.
@@ -69,3 +87,4 @@ Ref: [Kent C. Dodds](https://kentcdodds.com/blog/get-a-catch-block-error-message
 ## 📚 Documentation
 
 If you have lack of information, read `README.md`.
+<!-- endregion:project -->
